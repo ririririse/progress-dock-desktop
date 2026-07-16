@@ -1,0 +1,14 @@
+{
+  "name": "进度舱 · 任务、学习路线与 DDL 小组件",
+  "short_name": "进度舱",
+  "description": "任务进度、学习路线、DDL 日历和倒计时桌面小组件",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#5b67f1",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

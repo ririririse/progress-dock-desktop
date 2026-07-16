@@ -1,0 +1,29 @@
+{
+  "name": "progress-dock-desktop",
+  "version": "1.0.0",
+  "description": "本地优先的任务进度、DDL 与多分支学习路线桌面小组件。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ririririse/progress-dock-desktop.git"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 3000"
+  },
+  "dependencies": {
+    "next": "16.2.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@types\node": "22.19.19",
+    "@types\react": "19.2.14",
+    "@types\react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}
