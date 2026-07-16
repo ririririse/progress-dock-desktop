@@ -6,3 +6,5 @@ next-env.d.ts
 .DS_Store
 Progress-Dock-Windows-*.zip
 /release/
+/release-exe/
+/out/

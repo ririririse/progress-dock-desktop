@@ -13,7 +13,16 @@
 - 普通桌面窗口，不会始终浮在其他软件之上。
 - 支持安装为 PWA 并离线使用。
 
-## Windows 安装
+## Windows EXE 安装（推荐）
+
+1. 从 [Releases](https://github.com/ririririse/progress-dock-desktop/releases) 下载 `Progress-Dock-Setup-1.1.0.exe`。
+2. 双击 EXE，选择安装目录并完成安装。
+3. 安装程序会创建桌面和开始菜单快捷方式。
+4. 启动后无需 Node.js，也无需保持命令窗口运行。
+
+当前安装包尚未购买代码签名证书；如果 Windows SmartScreen 显示未知发布者，请先核对文件来自本仓库的 Release，再选择“更多信息 → 仍要运行”。
+
+## Windows ZIP 安装（备用）
 
 1. 从 [Releases](https://github.com/ririririse/progress-dock-desktop/releases) 下载 `Progress-Dock-Windows-v1.0.0.zip`。
 2. 将压缩包完整解压到固定文件夹，不要直接在压缩包内运行。

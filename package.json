@@ -1,8 +1,13 @@
 {
   "name": "progress-dock-desktop",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "本地优先的任务进度、DDL 与多分支学习路线桌面小组件。",
+  "main": "electron/main.cjs",
   "license": "MIT",
+  "author": {
+    "name": "Chen Wanxuan",
+    "url": "https://github.com/ririririse"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/ririririse/progress-dock-desktop.git"
@@ -13,17 +18,53 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start -H 127.0.0.1 -p 3000"
+    "start": "next start -H 127.0.0.1 -p 3000",
+    "electron": "electron .",
+    "package:win": "pnpm run build && electron-builder --win nsis --x64"
   },
-  "dependencies": {
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "electron": "^43.1.1",
+    "electron-builder": "^26.15.3",
     "next": "16.2.6",
     "react": "19.2.6",
-    "react-dom": "19.2.6"
-  },
-  "devDependencies": {
-    "@types\node": "22.19.19",
-    "@types\react": "19.2.14",
-    "@types\react-dom": "19.2.3",
+    "react-dom": "19.2.6",
     "typescript": "5.9.3"
+  },
+  "build": {
+    "appId": "com.ririririse.progressdock",
+    "productName": "Progress Dock",
+    "artifactName": "Progress-Dock-Setup-${version}.${ext}",
+    "asar": true,
+    "files": [
+      "electron/**/*",
+      "out/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release-exe"
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Progress Dock",
+      "deleteAppDataOnUninstall": false
+    }
   }
 }
